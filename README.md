@@ -38,9 +38,9 @@ uv run python stage0_sources.py           # the three extra Ewe sources go in da
 
 `stage5_distilgpt2.py` was run in its own environment (Python 3.12, `requirements-distilgpt2.txt`); its data split is reproducible with `uv run python stage5_distilgpt2.py prepare`.
 
-**Data and models.** Small files are in the repository under `data/`: the BPE tokenisers (`data/bpe/`, `data/wikitext/bpe_4000.json`), the English Section C splits (`data/domain/*/`) and the SmolLM2-135M adapters (`data/domain/adapters/SmolLM2-135M/`). The big files are on Google Drive: https://drive.google.com/drive/folders/1MsJ24hAK_nxFcqwV6GUNiWeM7IZ3ic6B
+**Data and models.** Small files are in the repository under `data/`: the BPE tokenisers (`data/bpe/`, `data/wikitext/bpe_4000.json`), the English Section C splits (`data/domain/*/`) and the SmolLM2-135M adapters (`data/domain/adapters/SmolLM2-135M/`). The big files below are not shared publicly, because the Ewe sources' licences are unclear (see `DATASHEET.md`); ask the team for access.
 
-| Drive folder | What | Put it at |
+| Folder | What | Put it at |
 |---|---|---|
 | `ewe_ngram/` | The final Ewe model: modified Kneser-Ney, order 5, ARPA format (383 MB) | `data/models/` |
 | `ewe_splits/` | The 15 frozen train/dev/test splits of the cleaned Ewe corpus (not committed: the Ewe sources' licences are unclear) | `data/splits/` |
